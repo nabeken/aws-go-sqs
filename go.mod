@@ -1,6 +1,6 @@
 module github.com/nabeken/aws-go-sqs/v4
 
-go 1.24
+go 1.25
 
 toolchain go1.27.5
 
@@ -15,7 +15,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 )
 
-require github.com/aws/smithy-go v1.30.0
+require github.com/aws/smithy-go v1.31.2
 
 require (
 	github.com/aws/aws-sdk-go-v2/credentials v1.21.11 // indirect
