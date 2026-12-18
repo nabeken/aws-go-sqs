@@ -1,5 +1,22 @@
 # Changelog
 
+## [4.2.2](https://github.com/nabeken/aws-go-sqs/compare/v4.2.1...v4.2.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#322](https://github.com/nabeken/aws-go-sqs/issues/322)) ([dc66de1](https://github.com/nabeken/aws-go-sqs/commit/dc66de1de44849be54953aaa0cf26ea5638e2999))
+* **deps:** update aws-sdk-go-v2 monorepo ([#325](https://github.com/nabeken/aws-go-sqs/issues/325)) ([82ae34b](https://github.com/nabeken/aws-go-sqs/commit/82ae34b2c89b179f74c0de6b78ad08b217b7e2e9))
+* **deps:** update aws-sdk-go-v2 monorepo ([#327](https://github.com/nabeken/aws-go-sqs/issues/327)) ([7634e3d](https://github.com/nabeken/aws-go-sqs/commit/7634e3d1ddcc5a70ac200b4a691e8eb5da0711d8))
+* **deps:** update aws-sdk-go-v2 monorepo ([#330](https://github.com/nabeken/aws-go-sqs/issues/330)) ([a648ee5](https://github.com/nabeken/aws-go-sqs/commit/a648ee52ac08160ba6ab406aeadb9572a671bd49))
+* **deps:** update aws-sdk-go-v2 monorepo ([#333](https://github.com/nabeken/aws-go-sqs/issues/333)) ([f066074](https://github.com/nabeken/aws-go-sqs/commit/f066074b9f75fe22fa118757d52fe7587d8d208c))
+* **deps:** update github-actions ([#328](https://github.com/nabeken/aws-go-sqs/issues/328)) ([ab348e8](https://github.com/nabeken/aws-go-sqs/commit/ab348e896c0509de24298599e7685a65e6c71b4d))
+* **deps:** update go to v1.27.5 ([#329](https://github.com/nabeken/aws-go-sqs/issues/329)) ([2a2030c](https://github.com/nabeken/aws-go-sqs/commit/2a2030cf2e70823c8f9b98f787b6fe0fd34958a0))
+* **deps:** update googleapis/release-please-action digest to 551209b ([#332](https://github.com/nabeken/aws-go-sqs/issues/332)) ([4a26fd2](https://github.com/nabeken/aws-go-sqs/commit/4a26fd2850118d8d653bd30ea2e4bad579bd39e7))
+* **deps:** update module github.com/aws/smithy-go to v1.28.11 ([#323](https://github.com/nabeken/aws-go-sqs/issues/323)) ([c19dc48](https://github.com/nabeken/aws-go-sqs/commit/c19dc48e467e111e1d53b69b54b409cd7dfdb873))
+* **deps:** update module github.com/aws/smithy-go to v1.28.13 ([#326](https://github.com/nabeken/aws-go-sqs/issues/326)) ([dba0af4](https://github.com/nabeken/aws-go-sqs/commit/dba0af421f2dfe58b5ddb623d3a4baea85ec54d2))
+* **deps:** update module github.com/aws/smithy-go to v1.30.0 ([#331](https://github.com/nabeken/aws-go-sqs/issues/331)) ([cfaaec5](https://github.com/nabeken/aws-go-sqs/commit/cfaaec578f4cc461577537d46d76118a100cd2d2))
+
 ## [4.2.1](https://github.com/nabeken/aws-go-sqs/compare/v4.2.0...v4.2.1) (2026-11-20)
 
 
